@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Licence &amp; Registration Verification | Sunrise Care Clinic</title>
+  <meta name="description" content="Sample clinic registration, doctor registration details, certificate preview, and verification disclaimer for the clinic website template.">
+  <link rel="icon" type="image/png" href="../images/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body data-page="licence">
+  <div id="site-top-bar"></div>
+  <div id="site-header"></div>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a> <span>/</span> <span>Licence &amp; Registration</span>
+        </nav>
+        <h1>Licence &amp; Registration Verification</h1>
+        <p>Transparent display of clinical establishment registration, practitioner credentials, and downloadable certificate documentation.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container" style="display:grid;gap:34px;">
+        <div class="notice notice-warning">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+          <div>
+            <strong style="display:block;margin-bottom:4px;">Fictional Demo Data Disclaimer</strong>
+            <span id="licence-disclaimer-text"></span>
+          </div>
+        </div>
+
+        <div class="reg-summary-card reveal">
+          <span class="eyebrow">Establishment Registration (Demo Placeholder)</span>
+          <h2 style="margin-bottom:18px;">Clinic Registration Certificate Details</h2>
+          <div class="reg-grid" id="licence-details-grid"></div>
+        </div>
+
+        <div class="certificate-preview-box reveal">
+          <div class="certificate-preview-bar">
+            <div>
+              <strong style="display:block;">Sample Registration Certificate Preview (PDF — Fictional Demo)</strong>
+              <span style="font-size:0.82rem;opacity:0.9;">Replace <code>certificates/sample-certificate.pdf</code> with the clinic owner's authentic document.</span>
+            </div>
+            <div style="display:flex;gap:10px;flex-wrap:wrap;">
+              <a href="../certificates/sample-certificate.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline-white btn-sm" id="open-certificate-btn">Open PDF</a>
+              <a href="../certificates/sample-certificate.pdf" download="Sunrise-Care-Clinic-Sample-Demo-Certificate.pdf" class="btn btn-secondary btn-sm" id="download-certificate-btn">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                <span>Download Sample Certificate</span>
+              </a>
+            </div>
+          </div>
+          <iframe src="../certificates/sample-certificate.pdf" class="certificate-frame" id="certificate-pdf-frame" title="Sample Clinic Registration Certificate PDF Preview"></iframe>
+        </div>
+
+        <div class="reveal">
+          <span class="eyebrow">Practitioner Credentials (Demo)</span>
+          <h2 style="margin-bottom:16px;">Doctor Registration Details</h2>
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Doctor Name</th>
+                  <th>Qualification</th>
+                  <th>Speciality</th>
+                  <th>Registration Number (Demo Placeholder)</th>
+                </tr>
+              </thead>
+              <tbody id="doctor-registrations-tbody"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="reg-summary-card reveal">
+          <h3 style="margin-bottom:14px;">Verification Information &amp; Clinic Owner Checklist</h3>
+          <ul class="check-list" id="verification-notes-list"></ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <div id="floating-actions"></div>
+
+  <script src="../js/config.js"></script>
+  <script src="../js/main.js"></script>
+</body>
+</html>
